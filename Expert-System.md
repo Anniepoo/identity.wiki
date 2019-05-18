@@ -1,3 +1,20 @@
+we want to have an intelligent wizard that helps configure the login system.
+
+The wizard can be started at any time the system is running by querying `run_expert_system`.
+Then a new URL is available `/login/configure`.
+
+The configuration page has a left sidebar with a list of decisions to make. The center area is reserved for
+the currently active item. The right sidebar is split vertically - above is a list of tasks that need done,
+and below is a list of security issues to deal with.
+
+![Layout diagram](https://github.com/Anniepoo/identity/blob/master/docs/wizardlayout.svg)
+
+The user 
+A design principle is that we only advise. We never block the user from continuing if they ignore our advice.
+
+Similarly, we never directly edit code, but we offer to change it.
+
+
 
 We really just need a list of things that must be true, a list of goals, some that share variables,
 and we start at the front and call each. If it fails, we call make_true(Goal), and that interacts with the user

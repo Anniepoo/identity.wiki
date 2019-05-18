@@ -10,7 +10,9 @@ and below is a list of security issues to deal with.
 ![Layout diagram](https://github.com/Anniepoo/identity/blob/master/docs/wizardlayout.svg)
 
 The user 
+
 A design principle is that we only advise. We never block the user from continuing if they ignore our advice.
+This means sometimes we need to let the user check something as complete.
 
 Similarly, we never directly edit code, but we offer to change it.
 

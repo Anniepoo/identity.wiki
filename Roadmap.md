@@ -47,6 +47,8 @@
  * admin logs in as user mode - to let admins change to being a user to help 'debug' user issues.
  * passwordless - to log in you give email and get a one-time link.
  * The [auth0.com](https://auth0.com/docs/api/authentication#introduction) APIs are useful for ideas
+ * See the [[2 Factor Authentication]] page for other login forms
+
 ### Additional items on login/registration pages
 
  * Registration and/or login time CAPTCHA

@@ -27,6 +27,7 @@ This is a list of login methods.  Note it's a **list**, not detailed instruction
 * apps like authy and 1pass - User pairs app with username. Then at login, opens app, which displays time-limited OTP, and types into website.
 * Phone is paired by sending it a OTP, then entering on website. Login is send phone a OTP, then user enters in website.
 * For access to site from mobile device - user installs site specific app and pairs with identity. App holds credentials.
+* one time emergency recovery IDs usually replace 'something I have', but are actually 'something I know'.
 
 
 

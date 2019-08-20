@@ -29,3 +29,8 @@ and has planner like actions. Then automatically take the action when only one i
 Alternatively, we could have 2 phases - first we ask the user what they want to do, and then we 
 copile what they need to do, and guide them through doing it. And maybe they can save their work
 in the second part. 
+
+## The Security Area
+
+Should this be split into a true security area, and an area for things that may affect usability?
+

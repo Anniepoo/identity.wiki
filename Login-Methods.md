@@ -10,6 +10,7 @@ This is a list of login methods.  Note it's a **list**, not detailed instruction
 ## 3rd party authentication methods
 * OAuth
 * OpenID
+* [Google Authenticator](https://en.wikipedia.org/wiki/Google_Authenticator) - mobile login
 
 ## "Something I am" methods that don't fit elsewhere
 * knock patterns to access devices

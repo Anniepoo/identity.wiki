@@ -16,7 +16,7 @@ This means sometimes we need to let the user check something as complete.
 
 Similarly, we never directly edit code, but we offer to change it.
 
-
+It would be nice if the user could click 'skip this for now'. Though having 'next' always be enabled is a better UX solution.
 
 We really just need a list of things that must be true, a list of goals, some that share variables,
 and we start at the front and call each. If it fails, we call make_true(Goal), and that interacts with the user

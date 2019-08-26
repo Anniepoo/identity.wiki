@@ -4,6 +4,8 @@
 
 [Another ORY Hydra tutorial](https://www.ory.sh/run-oauth2-server-open-source-api-security)
 
+[ORY Hydra docs](https://www.ory.sh/docs/hydra/)
+
 OAuth2.0 - Authorization framework
 
 OpenID Connect - authentication protocol atop OAuth2.0

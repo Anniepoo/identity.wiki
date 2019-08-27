@@ -34,13 +34,9 @@
 
 ###  Additional login options
 
- * add login via OAuth2  [simple guide to OAuth2 on web page](https://aaronparecki.com/oauth-2-simplified/#roles)
- * OAuth2 is the underlying protocol to get resource permission. Providers build "login with" atop it
-   * [Login with Twitter](https://developer.twitter.com/en/docs/twitter-for-websites/log-in-with-twitter/guides/implementing-sign-in-with-twitter.html)
-   * [Login with Google](https://developers.google.com/identity/sign-in/web/sign-in)
-   * There is an OpenIDConnect solution in SWI-Prolog in the form of pack [google_client.pl(http://www.swi-prolog.org/pldoc/doc/_SWI_/pack/googleclient/prolog/google_client.pl).
-   * Login using Github
-   * Consider either using [login-with](https://login-with.com/) or just "porting" it.
+ * [[QR based methods]]
+ * Make a decision about [[Social Login]]  
+ 
  * Allow 'username is email' - 
    * there are no true usernames, the username is just the users email.
    * accept the username or the email
@@ -96,41 +92,6 @@ It would be useful to have an expert system or _wizard_ that both leads the user
 performs a security check.
 
 The [[Expert System]] has a separate page.
-
-
-### Separate pack?
-
-It might be best to make a separate pack that does 
-
- * profile management - keeping track of a bunch of partially public data and allowing the user to update
- * gravatars - move the gravatar/svg-atar functionality to here
- * allows profile image upload
- * display names - separate from user names
- * gamification rating system like Stack Overflow
- * and other user management not strictly related to identity.
- * GDPR compliance / first time popup
- * All this should cooperate with hCard and microformats. See issue #2 and #3, and design phase should look for standards for all these.
- * Legal check expert system
-
-# other web design patterns
-
-Far down the road, pack(identity) could become one of a family of packs that work together
-
- * more general identity - profiles, display name, gravatar, gamification rating
- * auto generated CRUD similar to Rails scaffold
- * 'flash' pattern from rails, where the previous page's 'flash' is available
- * Hasura like 'watch this thing' against a knowledgebase
- * Site wide maintainence mode - ability to turn on 'sorry, we're down'
- * blog - similar to Raivo's blog core (maybe just integrate blog-core)
- * CMS
- * store
- * map roi
- * graph creation tool.
- * threading, up/down voting, moderators, tagging, rate-limits, quote-replying, retweeting, crossposting.
- * naughty word filtering - more general than just usernames
- * sentiment analysis to keep hate off site
- * anti-spam/anti-griefing assistance
- * customizable window - moodle like draggable content
 
 # 2FA design note
 

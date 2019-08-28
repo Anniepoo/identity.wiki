@@ -24,6 +24,9 @@ SMS 2FA
 a 'something I have'. 
 2. User now signs on using normal password, then entering OTP
 
+SMS 2FA is vulnerable to duplicated SIM card. Intruder convinces cell provider they're the user and obtains a duplicate SIM. They now have access to SMS 2FA.
+[discussion on twitter](https://twitter.com/beka_valentine/status/1166748263808000001)
+
  * OFA via QR code.
    * User signs in normally the first time
    * User pairs phone by scanning QR code with QR reader on phone and getting persistent QR auth cookie with signed token(UName, Expires).

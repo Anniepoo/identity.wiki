@@ -27,17 +27,3 @@ a 'something I have'.
 SMS 2FA is vulnerable to duplicated SIM card. Intruder convinces cell provider they're the user and obtains a duplicate SIM. They now have access to SMS 2FA.
 [discussion on twitter](https://twitter.com/beka_valentine/status/1166748263808000001)
 
- * OFA via QR code.
-   * User signs in normally the first time
-   * User pairs phone by scanning QR code with QR reader on phone and getting persistent QR auth cookie with signed token(UName, Expires).
-   * Use this to [make a QR code](https://developers.google.com/chart/infographics/docs/qr_codes).
-   * User now visits site to log in.
-   * They are shown a QR code with signed token(RandomNumberA, Expires).
-   * Every 5  sec the page polls, and is sent one of
-     * 'no'
-     * a new QR code (if the old one will expire soon), 
-     * a redirect URL with a signed token(RandomNumberA, Expires). 
-   * User scans QR code with a QR reader and visits URL. 
-   * If token hasn't expired, and phones cookie hasn't expired, we map RandomNumberA to UName locally.
-   * the next 5 sec poll then is sent the redirect URL with signed token(RandomNumberA, Expires). 
-

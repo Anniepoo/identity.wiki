@@ -27,3 +27,5 @@ a 'something I have'.
 SMS 2FA is vulnerable to duplicated SIM card. Intruder convinces cell provider they're the user and obtains a duplicate SIM. They now have access to SMS 2FA.
 [discussion on twitter](https://twitter.com/beka_valentine/status/1166748263808000001)
 
+https://twitter.com/Nash076/status/1167582652083429377
+

@@ -34,3 +34,15 @@ in the second part.
 
 Should this be split into a true security area, and an area for things that may affect usability?
 
+
+## Pages
+
+### Help with Advisor
+
+### Server setup
+ * Will you need sessions for non-logged-in users?
+ * Session length
+
+### (Sec) Remove database reset
+
+

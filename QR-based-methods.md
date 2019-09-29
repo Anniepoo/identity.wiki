@@ -17,4 +17,5 @@ WebTicket
    * User scans QR code with a QR reader and visits URL. 
    * If token hasn't expired, and phones cookie hasn't expired, we map RandomNumberA to UName locally.
    * the next 5 sec poll then is sent the redirect URL with signed token(RandomNumberA, Expires). 
-
+ * Ways to make a custom QR reader
+   * https://github.com/tanayseven/pitchy_bird   Uses Apache Cordova to make an apk app via web programming

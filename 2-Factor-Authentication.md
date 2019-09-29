@@ -29,3 +29,12 @@ SMS 2FA is vulnerable to duplicated SIM card. Intruder convinces cell provider t
 
 https://twitter.com/Nash076/status/1167582652083429377
 
+App based 2FA
+=============
+
+Use Authy/1pass
+
+or
+
+have a custom app. User pairs app with account, and then can log on simply by pushing button.
+Needs to be time limited? Think about security with this.

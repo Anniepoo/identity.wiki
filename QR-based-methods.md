@@ -19,3 +19,5 @@ WebTicket
    * the next 5 sec poll then is sent the redirect URL with signed token(RandomNumberA, Expires). 
  * Ways to make a custom QR reader
    * https://github.com/tanayseven/pitchy_bird   Uses Apache Cordova to make an apk app via web programming
+   * https://code.tutsplus.com/tutorials/android-sdk-create-a-barcode-reader--mobile-17162
+   * Unity allows deployment on many devices

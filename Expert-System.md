@@ -45,4 +45,6 @@ Should this be split into a true security area, and an area for things that may 
 
 ### (Sec) Remove database reset
 
+### Check that 2FA methods can be recovered if the user does not have the device
+
 

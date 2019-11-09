@@ -18,4 +18,4 @@ WebTicket
    * If token hasn't expired, and phones cookie hasn't expired, we map RandomNumberA to UName locally.
    * the next 5 sec poll then is sent the redirect URL with signed token(RandomNumberA, Expires). 
 
-See [[native app]]
+See [[phone app]]

@@ -10,3 +10,8 @@
 
 [jsqrcode javascript to parse qrcode on phone](https://github.com/LazarSoft/jsqrcode)
 
+ * Ways to make a custom QR reader
+   * https://github.com/tanayseven/pitchy_bird   Uses Apache Cordova to make an apk app via web programming
+   * https://code.tutsplus.com/tutorials/android-sdk-create-a-barcode-reader--mobile-17162
+   * Unity allows deployment on many devices
+   * React native is a better approach for mobile. Expo is a wrapper to make it easier to use. Here is a tutorial https://docs.expo.io/versions/v31.0.0/tutorials/create-floatyplane-game/

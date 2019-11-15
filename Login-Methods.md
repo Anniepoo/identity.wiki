@@ -11,7 +11,7 @@ This is a list of login methods.  Note it's a **list**, not detailed instruction
 * OAuth
 * OpenID
 * [Google Authenticator](https://en.wikipedia.org/wiki/Google_Authenticator) - mobile login
-* [Auth0](https://auth0.com/) , Stormpath, Okta, etc.
+* [Auth0](https://auth0.com/) , Stormpath, [Okta](https://developer.okta.com/), etc.
 
 ## "Something I am" methods that don't fit elsewhere
 * knock patterns to access devices

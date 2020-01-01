@@ -26,6 +26,8 @@ You aren't following the point. I am not saying verification can't work. I'm say
 
 Sure it does. If you verify it before they can connect or enter any sensitive or important data.
 
+These services should also provide "disavow" links so that I can disassociate my email address from the account, similar to one-click unsubscribe links.
+
 # activation email must demand user is logged in
 
 When you send someone a token via email and they click it, the server should be checking the client passing it has an active session token from the target account (or els force a login to get one). Otherwise an erroneous recipient can click it and will have access to the account.

@@ -32,6 +32,8 @@ When you send someone a token via email and they click it, the server should be 
 
 Ah! I'm annie@gmail.com but I fumble finger and put diggie@gmail.com . u click activation link, then perform password reset, which sends the reset email to your account.  You're saying the activation link should be to a page that demands session token or login.
 
+The real problem is when more product development happens down the road that builds on a "verified" email addy as a security credential if it was never strictly implemented that way.
+
 # changing account email
 
 I was thinking about this recently. I think many services make you confirm your email address on sign up. But I can't think of the last time I changed my email address and had to reconfirm it anywhere

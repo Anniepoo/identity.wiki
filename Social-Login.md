@@ -1,7 +1,6 @@
 # Social Login
 
-Also known as _3rd party authentication_ or _login with_, or just _OAuth_, these are methods that depend on a third party to 
-authenticate the user.
+Also known as _3rd party authentication_ or _login with_, or just _OAuth_, these are methods that depend on a third party to authenticate the user.
 
 ## Problems
 
@@ -10,6 +9,17 @@ The method is an approximation of [single sign on](https://en.wikipedia.org/wiki
 The method inherently provides at least some information to the authorization provider. Many of the providers are social media companies with poor privacy records and poor social responsibility records.
 
 It's Annie's policy to not emphasize these methods.
+
+## Authorization vs Authentication vs Pseudo-Authentication
+
+The [cute diagram with android droids and people on wikipedia)[https://en.wikipedia.org/wiki/OAuth#OpenID_vs._pseudo-authentication_using_OAuth] is useful for this.
+
+Pack Identity is about **authentication** - establishing that an http endpoint is communicating with an _agent_ (could be a program, or a browser, or mobile app) of an _identity_. An example would be "good old signin" with username and password on a website.
+
+**Authorization** is about establishing that a requester has permission from a user to use their stuff. An example is giving an app on your phone permission to read your Google Calendar.
+
+Now, Google has a permission that is just 'tell application my email address'. If a user can give you that
+permission, they've effectively demonstrated their identity. So authorization is _pseudo-authentication_ .
 
 ## Implementation
 

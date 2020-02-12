@@ -12,7 +12,10 @@ It's Annie's policy to not emphasize these methods.
 
 ## Authorization vs Authentication vs Pseudo-Authentication
 
-The [cute diagram with android droids and people on wikipedia)[https://en.wikipedia.org/wiki/OAuth#OpenID_vs._pseudo-authentication_using_OAuth] is useful for this.
+The [cute diagram with android droids and people on wikipedia](https://en.wikipedia.org/wiki/OAuth#OpenID_vs._pseudo-authentication_using_OAuth) is really misleading.
+
+Much better [explanation of OAuth2](https://aaronparecki.com/oauth-2-simplified/) here.
+Only covers the client side. The server calls the id server with the access token and authenticates it.
 
 Pack Identity is about **authentication** - establishing that an http endpoint is communicating with an _agent_ (could be a program, or a browser, or mobile app) of an _identity_. An example would be "good old signin" with username and password on a website.
 

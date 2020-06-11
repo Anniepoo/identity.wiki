@@ -19,6 +19,7 @@ packs that could be done. Those are listed below the sep. packs on this page.
  * GDPR compliance / first time popup
  * All this should cooperate with hCard and microformats. See issue #2 and #3, and design phase should look for standards for all these.
  * Legal check expert system
+ * API management - issue/delete keys, deal with JWT tokens
 
 # other web design patterns
 

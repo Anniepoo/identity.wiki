@@ -1,7 +1,7 @@
 CSRF
 
 
-
+Tanmai Gopal's comments on CSRF and storing jwt in cookies:
 
 Ok. So I’d forgotten the nuances of CSRF and cookies, so sharing some points here regarding token persistence:1. Don’t store JWT tokens in cookies because CSRF attacks are possible. CSRF is when tanmais-evil-website.com submits a GET/POST request to bank.com/pay?to=tanmai.
  - Cookies will get automatically sent

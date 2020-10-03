@@ -15,7 +15,7 @@ This is a list of login methods.  Note it's a **list**, not detailed instruction
 
 ## "Something I am" methods that don't fit elsewhere
 * knock patterns to access devices
-* biometrics like typing patterns
+* biometrics like typing patterns [TypingDNA](https://www.typingdna.com/demo-login.html?utm_source=Twitter&utm_medium=ads&utm_campaign=demo_growth)
 
 ## Methods involving QR codes
 * premade QR code -  eg a physical product that comes with an account. Possession of QR code is credentials
